@@ -9,6 +9,7 @@ Excel: Data cleaning, pivot tables, initial analysis
 SQL: Data extraction, joins, window functions, KPIs
 Power BI: Interactive dashboards, custom visuals, slicers, DAX
 Python: Data manipulation (Pandas), visualization (Matplotlib, Seaborn), exploratory data analysis
+
 📌 Business Requirements Covered
 To conduct a comprehensive analysis of blinkit sales performance,customer satisfication,and Inventory distribution to identify key insights and opportunities for optimization using various KPI's and visualizations in Power BI,SQL and Python.
 
@@ -17,6 +18,7 @@ Total Sales : The Overall revenue generated from all the items sold.
 Average Sales : The average revenue per sales.
 Number Of Items : The total count of different items sold.
 Average Rating : The average customer rating for items sold.
+
 📊 Charts & Visuals
 Total Sales by Fat Content - Donut Chart
 Total Sales By Item Type - Bar Chart
@@ -26,7 +28,9 @@ Sales By Outlet Size - Donut/Pie Chart
 Sales By Outlet Location - Funnel Map
 All Matrices by Outlet Type
 Dashboard Interaction View Dashboard
+
 📈 Insights Generated
+
 🔹 High Sales Correlation with Item Type and Fat Content
 Items with higher fat content (e.g., Full Cream, Whole Milk) showed significantly higher total sales, suggesting strong customer preference for richer food products.
 
